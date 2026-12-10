@@ -1,1 +1,0 @@
-# ganavi_lib
